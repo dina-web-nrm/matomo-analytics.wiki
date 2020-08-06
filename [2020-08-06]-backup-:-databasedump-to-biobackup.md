@@ -20,4 +20,4 @@ Host biobackup
 # crontab 
 for user <user> <p>
 
-`15 10 * * * cd /home/ingierli/repo/test-matomo/bin && ./backup-to-isit.sh`
+`15 10 * * * cd /home/<user>/repo/test-matomo/bin && ./backup-to-isit.sh`
