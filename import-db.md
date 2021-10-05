@@ -15,4 +15,6 @@ docker exec -i matomo-analytics_db_1 sh -c 'exec mysql -uroot
 # logga in på databasen
 ```
 docker exec -it matomo-analytics_db_1 bash
+mysql -uroot -p[password]
+MariaDB [matomo]> select * from matomo_user;
 ```
