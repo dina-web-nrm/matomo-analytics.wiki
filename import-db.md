@@ -9,3 +9,10 @@ farinspace
 Sep 14 '20 at 23:01
 
 ```
+
+docker exec -i matomo-analytics_db_1 sh -c 'exec mysql -uroot
+
+# logga in på databasen
+```
+docker exec -it matomo-analytics_db_1 bash
+```
