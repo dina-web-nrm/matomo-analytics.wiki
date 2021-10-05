@@ -10,7 +10,7 @@ Sep 14 '20 at 23:01
 
 ```
 
-docker exec -i matomo-analytics_db_1 sh -c 'exec mysql -uroot
+docker exec -i matomo-analytics_db_1 sh -c 'exec mysql -uroot -p ' < mysql_dump/matomo-2021-10-04.sql
 
 # logga in på databasen
 ```
