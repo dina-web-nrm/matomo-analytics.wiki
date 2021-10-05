@@ -31,3 +31,7 @@ MariaDB [matomo]> select * from matomo_user;
 +-----------+--------------------------------------------------------------+-----------------------+------------------+------------------+---------------------+----------------------+
 2 rows in set (0.000 sec)
 ```
+
+
+## import
+cat mysql-dump/matomo-2021-10-04.sql | docker exec -i matomo-analytics_db_1 /usr/bin/mysql -u root -p<password> matomo 
