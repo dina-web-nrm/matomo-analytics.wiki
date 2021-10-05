@@ -18,3 +18,16 @@ docker exec -it matomo-analytics_db_1 bash
 mysql -uroot -p[password]
 MariaDB [matomo]> select * from matomo_user;
 ```
+
+
+## select * from matomo_user
+```
+MariaDB [matomo]> select * from matomo_user;
++-----------+--------------------------------------------------------------+-----------------------+------------------+------------------+---------------------+----------------------+
+| login     | password                                                     | email                 | twofactor_secret | superuser_access | date_registered     | ts_password_modified |
++-----------+--------------------------------------------------------------+-----------------------+------------------+------------------+---------------------+----------------------+
+| anonymous |                                                              | anonymous@example.org |                  |                0 | 2021-10-04 15:00:46 | 2021-10-04 15:00:46  |
+| root      | $2y$10$Jr8uxVkCdCMGK/l7VNyhXeur7XLUaEqz.utkNhdKg/OH62rf/bHUS | inkimar@gmail.com     |                  |                1 | 2021-10-04 15:01:29 | 2021-10-04 15:01:29  |
++-----------+--------------------------------------------------------------+-----------------------+------------------+------------------+---------------------+----------------------+
+2 rows in set (0.000 sec)
+```
